@@ -1,6 +1,10 @@
 import sys
-x = int(input("x: "))
-y = int(input("y: "))
+try:
+  x = int(input("x: "))
+  y = int(input("y: "))
+except ValueError:
+  print("Cannot accept string value. Only integer.")
+  sys.exit(1)
 try:
   results = x / y
 except ZeroDivisionError:
