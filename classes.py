@@ -12,7 +12,7 @@ class F():
 Flight = F(3)
 people = ["Harry", "Ron", "Hermione", "Ginny"]
 for person in people:
-    success = F.add_passengers(person)
+    success = Flight.add_passengers(person)
     if success:
         print(f"Added {person} to flight successfully")
     else:
